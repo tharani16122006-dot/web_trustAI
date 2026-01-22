@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WebTrust AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>WebTrust AI</h2>
+</header>
+
+<section class="hero">
+  <h1>Website Authenticity Checker</h1>
+
+  <input id="urlInput" placeholder="https://example.com">
+  <button onclick="analyze()">Analyze</button>
+
+  <div class="meter">
+    <div class="circle">
+      <span id="riskValue">0%</span>
+    </div>
+  </div>
+
+  <h2 id="status"></h2>
+
+  <div id="explanation"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

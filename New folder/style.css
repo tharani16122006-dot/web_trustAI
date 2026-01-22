@@ -1,0 +1,50 @@
+body {
+  background: #0b0f1a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  color: #00ffd5;
+}
+
+input {
+  padding: 10px;
+  width: 300px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #00ffd5;
+  border: none;
+  cursor: pointer;
+}
+
+.meter {
+  margin: 40px auto;
+  width: 200px;
+  height: 200px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: conic-gradient(#00ff88 0deg, #ff5252 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotateX(20deg);
+  box-shadow: 0 0 30px #00ffd5;
+}
+
+.circle span {
+  font-size: 32px;
+}
+
+#explanation {
+  margin-top: 20px;
+  color: #ffdd57;
+}
